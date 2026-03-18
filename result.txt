@@ -1,0 +1,17 @@
+--- Game Session Report ---
+Character: Mage
+Status: Alive
+Achievements: MVP, Berserker, Tank
+Efficiency: 65
+
+
+Character: Warrior
+Status: Alive
+Achievements: Berserker
+Efficiency: 50
+
+
+Character: Archer
+Status: Alive
+Achievements: Lucky
+Efficiency: 45
