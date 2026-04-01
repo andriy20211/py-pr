@@ -14,22 +14,20 @@ def main():
         {"name": "Archer", "actions": [20, 0, 15, 0, 10]}
     ]
 
-    # Етап 1: ПР1
     char_results, _ = analyze_characters(characters_input)
     print("Аналіз ПР1 завершено") # ПЕРЕВІРКА 2
     
-    # Етап 2: ПР2
     processed_chars = assign_achievements(char_results)
     
-    # Етап 3: Фільтрація
+    # Фільтрація
     rewarded_chars = [c for c in processed_chars if c["achievements"]]
     rewarded_chars.sort(key=lambda x: x["total_score"], reverse=True)
     
-    # Етап 4: Збереження
+    # Збереження
     file_name = "result.txt"
     save_session_report(rewarded_chars, file_name)
     
-    # ПЕРЕВІРКА 3
+    # ПЕРЕВІРКА
     print(f"--- Успіх! Файл '{file_name}' створено ---")
     print(f"Шлях до файлу: {os.path.abspath(file_name)}")
 
